@@ -3,7 +3,6 @@
 
 some text
 
+##locak dev
 
-##Local development
-
-1. Open index.html in your browser.
+html dev tools
